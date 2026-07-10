@@ -1,0 +1,88 @@
+# Dependencies
+
+node_modules/
+
+
+# Builds
+
+.next/
+dist/
+build/
+
+
+# Environment
+
+.env
+.env.*
+!.env.example
+
+
+# Database
+
+*.db
+*.sqlite
+
+
+# Logs
+
+logs/
+*.log
+
+
+# OS
+
+.DS_Store
+
+
+# IDE
+
+.vscode/
+.idea/
+
+
+# Turbo
+
+.turbo/
+
+
+# Testing
+
+coverage/
+
+
+# Secrets
+
+*.pem
+*.key
+secretsd
+
+
+
+# TypeScript incremental build info
+
+*.tsbuildinfo
+
+
+# Next.js generated types
+
+next-env.d.ts
+
+
+# Native mobile build artifacts (apps/mobile is a native iOS/Android app)
+
+# Android / Gradle
+apps/mobile/**/.gradle/
+apps/mobile/**/build/
+apps/mobile/**/.kotlin/
+apps/mobile/**/local.properties
+apps/mobile/**/captures/
+# iOS / Xcode
+apps/mobile/**/*.xcuserstate
+apps/mobile/**/DerivedData/
+apps/mobile/**/.build/
+apps/mobile/**/xcuserdata/
+
+.env.local
+.env.production
+.vercel
+.env*
